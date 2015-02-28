@@ -1,8 +1,10 @@
 # Create a Bash configuration file (`bashrc`)
 
-In Git Bash, make sure you're in your home directory. You will be by default, but you can double-check with the "print working directory" command: pwd
+In Git Bash, make sure you're in your home directory. You will be by default, but you can double-check with the "print working directory" command: `pwd`
 
+```shell
 $ pwd
+```
 
 You should be in C:\Users\yourusername. If not, you can switch to that directory with the `cd` command, passing in the directory you want to switch to. You can always use a tilde (~) as a shortcut for your home directory.
 
