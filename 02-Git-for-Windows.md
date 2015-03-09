@@ -38,6 +38,10 @@ git version 1.9.5.msysgit.0
 
 If your version number is slightly different, that's fine. We just want to confirm that Git is available.
 
+# Turn On QuickEdit Mode
+
+Click the icon in the upper-left of your Git Bash window. Choose _Defaults_ from the menu. In the dialog box, turn on the checkbox labeled _QuickEdit Mode_. This will allow you to paste commands into Bash.
+
 # Configuring Git
 
 Next, tell Git what name and email address it should use to sign code that you've authored. Enter the following commands, substituting your actual name and email address:
