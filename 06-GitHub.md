@@ -44,4 +44,4 @@ If all is well, you should see a message like this:
 You've successfully authenticated, but GitHub does not provide shell access.
 ```
 
-If you see that message, you're ready for class!
+If you see that message, you're in good shape!
