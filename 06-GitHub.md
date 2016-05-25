@@ -36,7 +36,7 @@ Give your SSH Key a name (something to identify the machine on which the key was
 
 # Test your SSH key with your GitHub account
 
-Restart Git Bash, and type the following command:
+Type the following command:
 
 ```shell
 $ ssh -T git@github.com

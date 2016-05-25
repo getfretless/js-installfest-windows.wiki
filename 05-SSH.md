@@ -4,7 +4,7 @@ I recommend setting up an SSH key to simplify authentication with GitHub and oth
 
 ## Check for an existing key
 
-In Git Bash, make sure you're in your home directory. You will be by default, but you can double-check with the "print working directory" command: `pwd`
+In Babun, make sure you're in your home directory. You will be by default, but you can double-check with the "print working directory" command: `pwd`
 
 ```shell
 $ pwd
