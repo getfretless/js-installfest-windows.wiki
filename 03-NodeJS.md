@@ -21,4 +21,4 @@ C:\Users\whoever\AppData\Roaming\npm
 `-- bower@1.7.9
 ```
 
-### [[Next: Atom|04 Atom]]
+### [[Next: Text Editors|04 Text Editors]]

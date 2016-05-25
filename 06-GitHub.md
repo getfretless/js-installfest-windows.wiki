@@ -12,11 +12,15 @@ On the next screen, you'll see information about GitHub's free and paid plans. T
 
 # Add your public key to your GitHub account
 
-To send and receive code between your laptop and GitHub securely, you'll need to add your public SSH key to your GitHub account. **Never copy your private key to another machine unless you are absolutely sure what you're doing.**
+To send and receive code between your laptop and GitHub securely, you'll need to add your _public_ SSH key to your GitHub account. **Never copy your _private_ key to another machine unless you are absolutely sure what you're doing.**
 
-Open `~/.ssh/id_rsa.pub` in Atom, and copy its contents to the clipboard.
+Copy your public key to the clipboard with the following command:
 
-![Copy your public key to the clipboard](http://davestrus.com/images/atom-public-key.png)
+```shell
+$ cat .ssh/id_rsa.pub | pbcopy
+```
+
+> The `cat` command prints the contents of a text file to the screen—or more accurately, to STDOUT. The `pbcopy` command—which is not a standard UNIX utility, but is included with Babun—copies text to the clipboard. The pipe `|` takes the output from the command on the left and passes it as an argument to the command on the right.
 
 Now go to GitHub settings to add your public key to your account.
 
@@ -44,4 +48,19 @@ If all is well, you should see a message like this:
 You've successfully authenticated, but GitHub does not provide shell access.
 ```
 
-If you see that message, you're in good shape!
+If you see that message, you're in good shape! If you instead see something like...
+
+```shell
+This private key will be ignored.
+Load key "/home/whoever/.ssh/id_rsa": bad permissions
+Permission denied (publickey).
+```
+
+...then you need to run the following commands to change file permissions:
+
+```shell
+$ chmod -R 700 ~/.ssh/
+$ chmod 600 ~/.ssh/id_rsa
+```
+
+### [[Next: MongoDB|07 MongoDB]]
